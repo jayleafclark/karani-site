@@ -790,5 +790,17 @@
     "read_time": "7 min read",
     "date": "2026-11-20",
     "url": "/posts/scalping-vs-swing-trading-cost-and-time.html"
+  },
+  {
+    "slug": "pairs-trading-trading-the-spread",
+    "keyword": "pairs trading",
+    "title": "Pairs Trading: Trading the Spread",
+    "category": "Systematic Strategy",
+    "kd": 8,
+    "sv": 880,
+    "excerpt": "Pairs trading explained: the market-neutral long/short spread, what cointegration means, and why the spread can stay wide.",
+    "read_time": "7 min read",
+    "date": "2026-11-23",
+    "url": "/posts/pairs-trading-trading-the-spread.html"
   }
 ]
