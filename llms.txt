@@ -11,6 +11,7 @@
 Note: Karani is not a course, signal service, or open sign-up. Enrollment is invite-only. Nothing on the site is financial advice; futures trading carries substantial risk of loss.
 
 ## Articles
+- [What Is Drawdown in Trading?](https://karanimarkets.com/posts/what-is-drawdown-in-trading.html): What is drawdown in trading? A plain-English definition, how it differs from a single loss, and why deep drawdowns are so hard to recover from.
 - [Pairs Trading: Trading the Spread](https://karanimarkets.com/posts/pairs-trading-trading-the-spread.html): Pairs trading explained: the market-neutral long/short spread, what cointegration means, and why the spread can stay wide.
 - [Scalping vs Swing Trading: Cost and Time](https://karanimarkets.com/posts/scalping-vs-swing-trading-cost-and-time.html): Scalping vs swing trading compared by cost drag, trade frequency, and time commitment, so you can pick the style your schedule supports.
 - [Section 1256 Contracts: The 60/40 Tax Treatment](https://karanimarkets.com/posts/section-1256-contracts-the-60-40-tax-treatment.html): Section 1256 contracts explained: which futures and options qualify, the mark-to-market rule, and how the 60/40 tax split actually works.

@@ -802,5 +802,17 @@
     "read_time": "7 min read",
     "date": "2026-11-23",
     "url": "/posts/pairs-trading-trading-the-spread.html"
+  },
+  {
+    "slug": "what-is-drawdown-in-trading",
+    "keyword": "what is drawdown",
+    "title": "What Is Drawdown in Trading?",
+    "category": "Glossary",
+    "kd": 11,
+    "sv": 1300,
+    "excerpt": "What is drawdown in trading? A plain-English definition, how it differs from a single loss, and why deep drawdowns are so hard to recover from.",
+    "read_time": "6 min read",
+    "date": "2026-11-25",
+    "url": "/posts/what-is-drawdown-in-trading.html"
   }
 ]
