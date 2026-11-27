@@ -814,5 +814,17 @@
     "read_time": "6 min read",
     "date": "2026-11-25",
     "url": "/posts/what-is-drawdown-in-trading.html"
+  },
+  {
+    "slug": "rithmic-the-execution-layer-behind-your-platform",
+    "keyword": "rithmic",
+    "title": "Rithmic: The Execution Layer Behind Your Platform",
+    "category": "Brokers & Platforms",
+    "kd": 19,
+    "sv": 2900,
+    "excerpt": "What Rithmic actually is: the low-latency data and execution link between your broker and the exchange, not a trading platform itself.",
+    "read_time": "7 min read",
+    "date": "2026-11-27",
+    "url": "/posts/rithmic-the-execution-layer-behind-your-platform.html"
   }
 ]
