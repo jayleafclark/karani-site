@@ -826,5 +826,17 @@
     "read_time": "7 min read",
     "date": "2026-11-27",
     "url": "/posts/rithmic-the-execution-layer-behind-your-platform.html"
+  },
+  {
+    "slug": "what-is-a-tick-in-futures-es-example",
+    "keyword": "what is a tick",
+    "title": "What Is a Tick in Futures? ES Example",
+    "category": "Glossary",
+    "kd": 37,
+    "sv": 8100,
+    "excerpt": "What is a tick in futures trading? The ES tick is 0.25 index points, worth $12.50 per contract. Clear definition with examples.",
+    "read_time": "6 min read",
+    "date": "2026-11-30",
+    "url": "/posts/what-is-a-tick-in-futures-es-example.html"
   }
 ]
