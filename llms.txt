@@ -11,6 +11,7 @@
 Note: Karani is not a course, signal service, or open sign-up. Enrollment is invite-only. Nothing on the site is financial advice; futures trading carries substantial risk of loss.
 
 ## Articles
+- [Best Futures Broker: What to Compare](https://karanimarkets.com/posts/best-futures-broker-what-to-compare.html): What actually separates the best futures broker from the rest: commissions, day margins, platform support, and data fees compared honestly.
 - [What Is a Tick in Futures? ES Example](https://karanimarkets.com/posts/what-is-a-tick-in-futures-es-example.html): What is a tick in futures trading? The ES tick is 0.25 index points, worth $12.50 per contract. Clear definition with examples.
 - [Rithmic: The Execution Layer Behind Your Platform](https://karanimarkets.com/posts/rithmic-the-execution-layer-behind-your-platform.html): What Rithmic actually is: the low-latency data and execution link between your broker and the exchange, not a trading platform itself.
 - [What Is Drawdown in Trading?](https://karanimarkets.com/posts/what-is-drawdown-in-trading.html): What is drawdown in trading? A plain-English definition, how it differs from a single loss, and why deep drawdowns are so hard to recover from.
