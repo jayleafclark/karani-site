@@ -11,6 +11,7 @@
 Note: Karani is not a course, signal service, or open sign-up. Enrollment is invite-only. Nothing on the site is financial advice; futures trading carries substantial risk of loss.
 
 ## Articles
+- [NQ vs ES: Volatility and Dollar Risk](https://karanimarkets.com/posts/nq-vs-es-volatility-and-dollar-risk.html): NQ vs ES compared: tick values, typical session range, and how NQ's bigger point swings change stop and target sizing in dollar terms.
 - [ES vs NQ: Which Index Future to Trade](https://karanimarkets.com/posts/es-vs-nq-which-index-future-to-trade.html): ES vs NQ compared: tick value, volatility, and range, so you can match contract size and stop distance to your account.
 - [Best Futures Broker: What to Compare](https://karanimarkets.com/posts/best-futures-broker-what-to-compare.html): What actually separates the best futures broker from the rest: commissions, day margins, platform support, and data fees compared honestly.
 - [What Is a Tick in Futures? ES Example](https://karanimarkets.com/posts/what-is-a-tick-in-futures-es-example.html): What is a tick in futures trading? The ES tick is 0.25 index points, worth $12.50 per contract. Clear definition with examples.

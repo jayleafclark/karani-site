@@ -862,5 +862,17 @@
     "read_time": "7 min read",
     "date": "2026-12-04",
     "url": "/posts/es-vs-nq-which-index-future-to-trade.html"
+  },
+  {
+    "slug": "nq-vs-es-volatility-and-dollar-risk",
+    "keyword": "nq vs es",
+    "title": "NQ vs ES: Volatility and Dollar Risk",
+    "category": "Comparisons",
+    "kd": 0,
+    "sv": 110,
+    "excerpt": "NQ vs ES compared: tick values, typical session range, and how NQ's bigger point swings change stop and target sizing in dollar terms.",
+    "read_time": "7 min read",
+    "date": "2026-12-07",
+    "url": "/posts/nq-vs-es-volatility-and-dollar-risk.html"
   }
 ]
