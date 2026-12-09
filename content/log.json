@@ -874,5 +874,17 @@
     "read_time": "7 min read",
     "date": "2026-12-07",
     "url": "/posts/nq-vs-es-volatility-and-dollar-risk.html"
+  },
+  {
+    "slug": "what-is-discretionary-trading-its-real-cost",
+    "keyword": "what is discretionary trading",
+    "title": "What Is Discretionary Trading? Its Real Cost",
+    "category": "Systematic Strategy",
+    "kd": 0,
+    "sv": 110,
+    "excerpt": "What is discretionary trading? A clear definition, plus the hidden cost: inconsistency you can't backtest or diagnose after the fact.",
+    "read_time": "6 min read",
+    "date": "2026-12-09",
+    "url": "/posts/what-is-discretionary-trading-its-real-cost.html"
   }
 ]

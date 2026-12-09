@@ -11,6 +11,7 @@
 Note: Karani is not a course, signal service, or open sign-up. Enrollment is invite-only. Nothing on the site is financial advice; futures trading carries substantial risk of loss.
 
 ## Articles
+- [What Is Discretionary Trading? Its Real Cost](https://karanimarkets.com/posts/what-is-discretionary-trading-its-real-cost.html): What is discretionary trading? A clear definition, plus the hidden cost: inconsistency you can't backtest or diagnose after the fact.
 - [NQ vs ES: Volatility and Dollar Risk](https://karanimarkets.com/posts/nq-vs-es-volatility-and-dollar-risk.html): NQ vs ES compared: tick values, typical session range, and how NQ's bigger point swings change stop and target sizing in dollar terms.
 - [ES vs NQ: Which Index Future to Trade](https://karanimarkets.com/posts/es-vs-nq-which-index-future-to-trade.html): ES vs NQ compared: tick value, volatility, and range, so you can match contract size and stop distance to your account.
 - [Best Futures Broker: What to Compare](https://karanimarkets.com/posts/best-futures-broker-what-to-compare.html): What actually separates the best futures broker from the rest: commissions, day margins, platform support, and data fees compared honestly.
