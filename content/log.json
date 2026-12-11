@@ -886,5 +886,17 @@
     "read_time": "6 min read",
     "date": "2026-12-09",
     "url": "/posts/what-is-discretionary-trading-its-real-cost.html"
+  },
+  {
+    "slug": "profit-factor-gross-wins-over-gross-losses",
+    "keyword": "profit factor trading",
+    "title": "Profit Factor: Gross Wins Over Gross Losses",
+    "category": "Backtesting & Data",
+    "kd": 0,
+    "sv": 110,
+    "excerpt": "Profit factor in trading is gross wins divided by gross losses. Here's how to read it, what counts as healthy, and why it lies on small samples.",
+    "read_time": "7 min read",
+    "date": "2026-12-11",
+    "url": "/posts/profit-factor-gross-wins-over-gross-losses.html"
   }
 ]
