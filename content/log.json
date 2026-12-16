@@ -910,5 +910,17 @@
     "read_time": "6 min read",
     "date": "2026-12-14",
     "url": "/posts/what-is-the-sharpe-ratio-a-traders-view.html"
+  },
+  {
+    "slug": "what-is-a-stop-limit-order-the-gap-risk",
+    "keyword": "what is a stop limit order",
+    "title": "What Is a Stop-Limit Order? The Gap Risk",
+    "category": "Glossary",
+    "kd": 19,
+    "sv": 2400,
+    "excerpt": "What is a stop-limit order? It triggers a limit order at your price, but in a fast market it can fail to fill at all. Here's the mechanism.",
+    "read_time": "6 min read",
+    "date": "2026-12-16",
+    "url": "/posts/what-is-a-stop-limit-order-the-gap-risk.html"
   }
 ]
