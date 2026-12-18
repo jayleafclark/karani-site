@@ -11,6 +11,7 @@
 Note: Karani is not a course, signal service, or open sign-up. Enrollment is invite-only. Nothing on the site is financial advice; futures trading carries substantial risk of loss.
 
 ## Articles
+- [ES Tick Value: $12.50 Per Tick Math](https://karanimarkets.com/posts/es-tick-value-1250-per-tick-math.html): ES tick value is $12.50 per tick. See the math behind tick size, point value, and converting an 8-point stop into dollars.
 - [What Is a Stop-Limit Order? The Gap Risk](https://karanimarkets.com/posts/what-is-a-stop-limit-order-the-gap-risk.html): What is a stop-limit order? It triggers a limit order at your price, but in a fast market it can fail to fill at all. Here's the mechanism.
 - [What Is the Sharpe Ratio? A Trader's View](https://karanimarkets.com/posts/what-is-the-sharpe-ratio-a-traders-view.html): What is the Sharpe ratio, how it's calculated, and why a strong number can still hide real trading risk.
 - [Profit Factor: Gross Wins Over Gross Losses](https://karanimarkets.com/posts/profit-factor-gross-wins-over-gross-losses.html): Profit factor in trading is gross wins divided by gross losses. Here's how to read it, what counts as healthy, and why it lies on small samples.

@@ -922,5 +922,17 @@
     "read_time": "6 min read",
     "date": "2026-12-16",
     "url": "/posts/what-is-a-stop-limit-order-the-gap-risk.html"
+  },
+  {
+    "slug": "es-tick-value-1250-per-tick-math",
+    "keyword": "es tick value",
+    "title": "ES Tick Value: $12.50 Per Tick Math",
+    "category": "ES Mechanics",
+    "kd": 3,
+    "sv": 260,
+    "excerpt": "ES tick value is $12.50 per tick. See the math behind tick size, point value, and converting an 8-point stop into dollars.",
+    "read_time": "5 min read",
+    "date": "2026-12-18",
+    "url": "/posts/es-tick-value-1250-per-tick-math.html"
   }
 ]

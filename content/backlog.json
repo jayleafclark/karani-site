@@ -933,7 +933,7 @@
     "slug": "es-tick-value-1250-per-tick-math",
     "title": "ES Tick Value: $12.50 Per Tick Math",
     "angle": "Break down 0.25 points = $12.50, 1 point = $50, and how many ticks equal a common 8-point stop.",
-    "status": "pending"
+    "status": "published"
   },
   {
     "keyword": "trading bot",
