@@ -934,5 +934,17 @@
     "read_time": "5 min read",
     "date": "2026-12-18",
     "url": "/posts/es-tick-value-1250-per-tick-math.html"
+  },
+  {
+    "slug": "trading-bots-for-futures-what-they-can-do",
+    "keyword": "trading bot",
+    "title": "Trading Bots for Futures: What They Can Do",
+    "category": "Automated Trading",
+    "kd": 25,
+    "sv": 3600,
+    "excerpt": "What a trading bot actually automates in futures, why backtests mislead, and the guardrails that separate a tool from a gamble.",
+    "read_time": "7 min read",
+    "date": "2026-12-21",
+    "url": "/posts/trading-bots-for-futures-what-they-can-do.html"
   }
 ]
