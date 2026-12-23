@@ -11,6 +11,7 @@
 Note: Karani is not a course, signal service, or open sign-up. Enrollment is invite-only. Nothing on the site is financial advice; futures trading carries substantial risk of loss.
 
 ## Articles
+- [Tradovate Review: Cloud Access and Fees](https://karanimarkets.com/posts/tradovate-review-cloud-access-and-fees.html): A plain-language Tradovate review: how the flat-fee plans work, what mobile access gives you, and where the charting falls short for ES traders.
 - [Trading Bots for Futures: What They Can Do](https://karanimarkets.com/posts/trading-bots-for-futures-what-they-can-do.html): What a trading bot actually automates in futures, why backtests mislead, and the guardrails that separate a tool from a gamble.
 - [ES Tick Value: $12.50 Per Tick Math](https://karanimarkets.com/posts/es-tick-value-1250-per-tick-math.html): ES tick value is $12.50 per tick. See the math behind tick size, point value, and converting an 8-point stop into dollars.
 - [What Is a Stop-Limit Order? The Gap Risk](https://karanimarkets.com/posts/what-is-a-stop-limit-order-the-gap-risk.html): What is a stop-limit order? It triggers a limit order at your price, but in a fast market it can fail to fill at all. Here's the mechanism.
