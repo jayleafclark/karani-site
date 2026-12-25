@@ -11,6 +11,7 @@
 Note: Karani is not a course, signal service, or open sign-up. Enrollment is invite-only. Nothing on the site is financial advice; futures trading carries substantial risk of loss.
 
 ## Articles
+- [What Is the VIX? The Fear Gauge for ES](https://karanimarkets.com/posts/what-is-the-vix-the-fear-gauge-for-es.html): What is the VIX? A plain-English guide to the CBOE volatility index, how it's calculated, and how ES futures traders actually use it.
 - [Tradovate Review: Cloud Access and Fees](https://karanimarkets.com/posts/tradovate-review-cloud-access-and-fees.html): A plain-language Tradovate review: how the flat-fee plans work, what mobile access gives you, and where the charting falls short for ES traders.
 - [Trading Bots for Futures: What They Can Do](https://karanimarkets.com/posts/trading-bots-for-futures-what-they-can-do.html): What a trading bot actually automates in futures, why backtests mislead, and the guardrails that separate a tool from a gamble.
 - [ES Tick Value: $12.50 Per Tick Math](https://karanimarkets.com/posts/es-tick-value-1250-per-tick-math.html): ES tick value is $12.50 per tick. See the math behind tick size, point value, and converting an 8-point stop into dollars.
