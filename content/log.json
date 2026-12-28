@@ -970,5 +970,17 @@
     "read_time": "7 min read",
     "date": "2026-12-25",
     "url": "/posts/what-is-the-vix-the-fear-gauge-for-es.html"
+  },
+  {
+    "slug": "algorithmic-trading-what-it-is-for-retail",
+    "keyword": "algorithmic trading",
+    "title": "Algorithmic Trading: What It Is for Retail",
+    "category": "Automated Trading",
+    "kd": 33,
+    "sv": 5400,
+    "excerpt": "Algorithmic trading explained plainly: what it is, how it differs from HFT, and what a retail ES algorithm actually does day to day.",
+    "read_time": "7 min read",
+    "date": "2026-12-28",
+    "url": "/posts/algorithmic-trading-what-it-is-for-retail.html"
   }
 ]
