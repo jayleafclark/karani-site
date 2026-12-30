@@ -982,5 +982,17 @@
     "read_time": "7 min read",
     "date": "2026-12-28",
     "url": "/posts/algorithmic-trading-what-it-is-for-retail.html"
+  },
+  {
+    "slug": "amp-futures-margins-day-vs-overnight",
+    "keyword": "amp futures margin",
+    "title": "AMP Futures Margins: Day vs Overnight",
+    "category": "Brokers & Platforms",
+    "kd": 9,
+    "sv": 720,
+    "excerpt": "AMP Futures margin explained: how low intraday day-trading margins differ from higher overnight maintenance margin, and what it means for sizing ES positions.",
+    "read_time": "7 min read",
+    "date": "2026-12-30",
+    "url": "/posts/amp-futures-margins-day-vs-overnight.html"
   }
 ]
