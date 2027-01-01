@@ -994,5 +994,17 @@
     "read_time": "7 min read",
     "date": "2026-12-30",
     "url": "/posts/amp-futures-margins-day-vs-overnight.html"
+  },
+  {
+    "slug": "mes-futures-the-micro-e-mini-sandp-500",
+    "keyword": "mes futures",
+    "title": "MES Futures: The Micro E-mini S&P 500",
+    "category": "Getting Started",
+    "kd": 16,
+    "sv": 1600,
+    "excerpt": "MES futures explained: contract size, $5 per point, day margin near $40-50, and why small accounts trade the Micro E-mini S&P 500.",
+    "read_time": "7 min read",
+    "date": "2027-01-01",
+    "url": "/posts/mes-futures-the-micro-e-mini-sandp-500.html"
   }
 ]
